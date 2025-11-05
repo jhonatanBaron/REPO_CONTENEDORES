@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor general */
+.contenedor-principal {
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* Encabezado superior */
+.encabezado {
+    border: 2px solid #333;
+    background-color: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Contenedor inferior con tres divisiones */
+.contenedor-inferior {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* Cada caja individual */
+.caja {
+    border: 2px solid #333;
+    border-radius: 5px;
+    padding: 15px;
+    width: 30%;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.caja h2 {
+    text-align: center;
+    color: #4a90e2;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 700px) {
+    .contenedor-inferior {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .caja {
+        width: 80%;
+        margin-bottom: 15px;
+    }
+}
